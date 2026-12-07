@@ -1,2 +1,2 @@
 # Release evidence parsers only; the product runtime has no core dependency.
-packaging==26.3
+packaging==26.4
